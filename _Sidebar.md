@@ -11,6 +11,6 @@
 
  [Basecalling settings](Basecalling-settings)
 
- [Adaptive sampling ReadUntil](Adaptive-sampling-ReadUntil)
+ [Adaptive sampling (ReadUntil)](Adaptive-sampling-ReadUntil)
 
  [Other resources](Other-resources)	
