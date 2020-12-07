@@ -1,6 +1,8 @@
 # Overview
  [Home](Home)
 
+ [The story](The-story)
+
 ### [Getting started](Getting-started)	 
  [Setup](Setup)	
 
