@@ -5,3 +5,5 @@ This project came about as a thought that I had whilst sitting in hospital waiti
 ## Recent highlight
 
 Our work was recently highlight in an article on genomics published by the New Zealand Herald. You can find the full story [here](https://www.nzherald.co.nz/nz/the-genius-of-genomics-the-revolution-that-helped-nz-quash-covid-19/EFJWSHSL3TTYNNKYA5WEROIKHY/).
+
+> "This tool is only limited by the imagination of those who use it – it falls upon us to find new ways of using it in different contexts."
