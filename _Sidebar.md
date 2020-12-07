@@ -4,7 +4,7 @@
  [The story so far](The-story-so-far)
 
 ### [Getting started](Getting-started)	 
- [Setup](Setup)	
+ [Setup (detailed)](Setup)	
 
  [Quick start](Quick-start)	
 
