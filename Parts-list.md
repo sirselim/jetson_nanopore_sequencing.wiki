@@ -1,12 +1,12 @@
-| :exclamation:  This section is under construction   |
-|-----------------------------------------------------|
-
 ### Parts list (Hardware)
 
 I've been asked about part's lists, what are we using, where do we get if from? So the below is an attempt to address this. If others have confirmed working hardware please feel free to make a PR/issue or similar.
 
-**Note:** in the below I have highlighted which components are confirmed as working by our team.  
-**Warning:** all prices are in New Zealand dollars unless otherwise stated. For us in New Zealand we need to import the Jetson boards, there are no local resellers.
+| :information_source: In the below I have highlighted which components are confirmed as working by our team. |
+|---------------|
+
+| :exclamation:  All prices are in New Zealand dollars unless otherwise stated. For us in New Zealand we need to import the Jetson boards, there are no local resellers. |
+|-----------------------------|
 
 #### **Main components**  
 The components listed below act as a replacement for a desktop computer or laptop to run MinKnow and interface with the ONT MinION. The benefit of the Nvidia Jetson family of *'single board computers'* is in their price and performance. The key feature being the onboard GPU, which, on the Xavier models at least, is more than able to keep up with live base calling a MinION flow cell. They also act as nice little headless base call servers.
