@@ -1,16 +1,16 @@
 # Overview
  [Home](Home)
 
-### [Getting started](Getting started)	 
+### [Getting started](Getting-started)	 
  [Setup](Setup)	
 
- [Quick start](Quick start)	
+ [Quick start](Quick-start)	
 
 # Other resources	
- [Parts list](Parts list)
+ [Parts list](Parts-list)
 
- [Basecalling settings](Basecalling settings)
+ [Basecalling settings](Basecalling-settings)
 
- [Adaptive sampling ReadUntil](Adaptive sampling ReadUntil)
+ [Adaptive sampling ReadUntil](Adaptive-sampling-ReadUntil)
 
- [Other resources](Other resources)	
+ [Other resources](Other-resources)	
