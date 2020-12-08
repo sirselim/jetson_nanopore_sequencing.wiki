@@ -4,7 +4,7 @@
  [The story so far](The-story-so-far)
 
  [Introducing the Nvidia Jetson](Nvidia-jetson)
-  * [Jetson specs](Nvidia-jetson)
+  * [Jetson specs](Nvidia-jetson#jetson-xavier-agxnx-specs)
 
 ### [Getting started](Getting-started)	 
  [Setup (detailed)](Setup)	
