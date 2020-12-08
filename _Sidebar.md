@@ -3,6 +3,8 @@
 
  [The story so far](The-story-so-far)
 
+ [Introducing the Nvidia Jetson](Nvidia-jetson)
+
 ### [Getting started](Getting-started)	 
  [Setup (detailed)](Setup)	
 
