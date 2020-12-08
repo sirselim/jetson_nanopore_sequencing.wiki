@@ -11,6 +11,8 @@
 
  [Quick start](Quick-start)	
 
+ [Notes and Caveats](Notes and Caveats)
+
 # Other resources	
  [Parts list](Parts-list)
 
