@@ -14,6 +14,8 @@
 # Other resources	
  [Parts list](Parts-list)
 
+ [Repository file descriptions](files)
+
  [Basecalling settings](Basecalling-settings)
 
  [Adaptive sampling (ReadUntil)](Adaptive-sampling-ReadUntil)
