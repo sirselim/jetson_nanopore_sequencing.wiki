@@ -1,3 +1,4 @@
+## Changing the `CPUQuota` for running processes
 
 By default there is a setting in the `systemd` minknow.service file that appears to limit the loading of the systems CPUs - look for the variable `CPUQuota` and you notice it's default is `CPUQuota=300%`
 
