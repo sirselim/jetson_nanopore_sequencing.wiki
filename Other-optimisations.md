@@ -1,6 +1,6 @@
 ## Changing the `CPUQuota` for running processes
 
-By default there is a setting in the `systemd` minknow.service file that appears to limit the loading of the systems CPUs - look for the variable `CPUQuota` and you notice it's default is `CPUQuota=300%`
+By default there is a setting in the `systemd` minknow.service file that appears to limit the loading of the systems CPUs - look for the variable `CPUQuota` and you'll notice it's default is `CPUQuota=300%` (for the MinIT configuration at least). Modifying this variable has provided quite dramatic increases in performance for particular applications/processes.
 
 #### Jetson Xavier NX (6 cores)
 
