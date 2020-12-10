@@ -20,6 +20,8 @@
 
  [Basecalling settings](Basecalling-settings)
 
+ [Other optimisations](Other-optimisations)
+
  [Adaptive sampling (ReadUntil)](Adaptive-sampling-ReadUntil)
 
  [Other resources](Other-resources)	
