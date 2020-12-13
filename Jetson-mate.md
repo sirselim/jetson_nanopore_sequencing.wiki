@@ -1,6 +1,6 @@
 > _Jetson Mate is a carrier board which can install up to 4 Nvidia Jetson Nano/NX SoMs. There is an on board 5-port gigabit switch enabling the 4 SoMs to communicate with each other. All the 3 peripheral SoMs can be powered on or off separately. With one 65w PD power adapter and 1 ethernet cable, developers can easily build their own Jetson Cluster._
 
-Store page: https://www.seeedstudio.com/Jetson-Mate-Cooling-Kit-p-4784.html
+Store page: https://www.seeedstudio.com/Jetson-Mate-Cooling-Kit-p-4784.html  
 Seeed wiki: https://wiki.seeedstudio.com/Jetson-Mate/
 
 ### Jetson Mate specifications:
