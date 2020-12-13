@@ -27,3 +27,5 @@
  [Other resources](Other-resources)	
 
  [Version table](Version-table)
+
+ [Jetson Mate](Jetson-mate)
